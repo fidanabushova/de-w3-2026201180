@@ -1,4 +1,4 @@
-# Qərar jurnalı · M2026201180
+# Qərar jurnalı · 2026201180
 
 ## Q0. Generatora hansı ID verilir
 - **Seçim:** `python gen_w3.py 2026201180`.

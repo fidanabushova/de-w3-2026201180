@@ -7,7 +7,7 @@ from pathlib import Path
 
 from sqlalchemy import create_engine, text
 
-STUDENT_ID = "M2026201180"
+STUDENT_ID = "2026201180"
 
 # gen_w3.py ID-ni int() ilə oxuyur, "M" hərfi qəbul olunmur -> yalnız rəqəmlər (DECISIONS.md, Q0)
 SEED_ID = int(re.sub(r"\D", "", STUDENT_ID))

@@ -1,4 +1,4 @@
-# Həftə 3 — Hesabat · Fidan Abuşova · ID M2026201180 · M656a
+# Həftə 3 — Hesabat · Fidan Abuşova · ID 2026201180 · M656a
 
 ## 1. Domen
 `python gen_w3.py 2026201180` → **kitabxana** (oxucu, kitab, götürmə). Filiallar: **Səbail, Nəsimi, Nərimanov**.
@@ -8,7 +8,7 @@
 **Dənəvərlik:** fakt cədvəlinin bir sətri bir götürmə hadisəsidir (`event_id`): bir şəxs, bir element, bir filial, bir gün və `quantity` ədəd.
 
 ## 2. Sxem
-- Əl ilə çəkilmiş sxem: `schema/star_schema_hand.jpg`. Kodla çəkilmiş sxem: `schema/star_schema.md`. DDL: `schema.sql`.
+- Əl ilə çəkilmiş sxem üçün nəzərdə tutulan fayl: `schema/star_schema_hand.jpg` (göndərilən ZIP-də bu foto yoxdur; tələbə əlavə etməlidir). Kodla çəkilmiş sxem: `schema/star_schema.md`. DDL: `schema.sql`.
 - Sxemdə fakt `fact_event` və 4 ölçü var: `dim_date`, `dim_person` (SCD2), `dim_item`, `dim_branch`. DDL-də PK/FK, NOT NULL və 10 CHECK məhdudiyyəti var.
 
 ## 3. Yükləmə (SQLAlchemy, parametrli)

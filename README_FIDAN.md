@@ -2,7 +2,7 @@
 
 Bu paketdə tapşırığın kodu hazırdır. Datanı, bazanı, nəticələri, ekran görüntülərini və commit-ləri **siz öz kompüterinizdə** yaradırsınız. Ulduz sxemini isə **kağızda əl ilə** çəkirsiniz.
 
-**Sizin domeniniz:** ID `M2026201180` ilə generator **kitabxana** (oxucu, kitab, götürmə) domenini və **Səbail, Nəsimi, Nərimanov** filiallarını verir. Generatoru işə salanda ekranda bu çap olunacaq. Kodda cədvəl adları ümumidir: `dim_person` (oxucu), `dim_item` (kitab), `fact_event` (götürmə). Ona görə ID dəyişsə də kod işləyir.
+**Sizin domeniniz:** ID `2026201180` ilə generator **kitabxana** (oxucu, kitab, götürmə) domenini və **Səbail, Nəsimi, Nərimanov** filiallarını verir. Generatoru işə salanda ekranda bu çap olunacaq. Kodda cədvəl adları ümumidir: `dim_person` (oxucu), `dim_item` (kitab), `fact_event` (götürmə). Ona görə ID dəyişsə də kod işləyir.
 
 Bütün iş təxminən 1–1.5 saat çəkir.
 
@@ -10,8 +10,8 @@ Bütün iş təxminən 1–1.5 saat çəkir.
 
 ## 0. Hazırlıq
 
-1. Qovluğu Masaüstünə köçürün və adını dəyişin: **`de-w3-M2026201180`**.
-2. **ID-ni yoxlayın:** `src\common.py`-də `STUDENT_ID = "M2026201180"`.
+1. Qovluğu Masaüstünə köçürün və adını dəyişin: **`de-w3-2026201180`**.
+2. **ID-ni yoxlayın:** `src\common.py`-də `STUDENT_ID = "2026201180"`.
 3. Qovluqda PowerShell açın:
 ```powershell
 git init -b main
@@ -131,10 +131,10 @@ git add screenshots\08_git.png; git commit -m "Ekran görüntüsü: git log"
 
 ## Addım 7 — GitHub və təhvil
 
-1. https://github.com/new səhifəsində **`de-w3-M2026201180`** adlı **Public** repozitoriya yaradın.
-2. `<istifadəçi-adınız>` yerinə öz GitHub adınızı yazın:
+1. https://github.com/new səhifəsində **`de-w3-2026201180`** adlı **Public** repozitoriya yaradın.
+2. `fidanabushova` yerinə öz GitHub adınızı yazın:
 ```powershell
-git remote add origin https://github.com/<istifadəçi-adınız>/de-w3-M2026201180.git
+git remote add origin https://github.com/fidanabushova/de-w3-2026201180.git
 git push -u origin main
 ```
 3. Classroom-da **Add or create → Link** ilə linki əlavə edib **Turn in** basın.
@@ -144,7 +144,7 @@ git push -u origin main
 ```powershell
 python src\make_word.py
 ```
-**`Hefte3_M2026201180.docx`** yaranır. İçində adınız, ID, GitHub linki, domen, əl ilə çəkdiyiniz sxem, cədvəllər, 8 ekranınız və qərarlar olur. Bütün rəqəmlər sizin bazanızdan avtomatik götürülür.
+**`Hefte3_2026201180.docx`** yaranır. İçində adınız, ID, GitHub linki, domen, əl ilə çəkdiyiniz sxem, cədvəllər, 8 ekranınız və qərarlar olur. Bütün rəqəmlər sizin bazanızdan avtomatik götürülür.
 
 ---
 
