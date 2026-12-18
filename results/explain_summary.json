@@ -1,0 +1,32 @@
+{
+ "timings_ms": {
+  "a_branch_monthly": 6.437300000015966,
+  "b_top3_items_per_month": 10.13680000005479,
+  "c_branch_growth_lag": 6.90630000008241,
+  "d2_unused_items_check": 7.170099999711965,
+  "d_unused_items": 2.5556000000506174,
+  "e_branch_revenue_scd2_vs_scd1": 6.596600000193575,
+  "scd_top_person_versions": 6.513700000141398
+ },
+ "slowest": "b_top3_items_per_month",
+ "indexes": [
+  "idx_fact_date",
+  "idx_fact_item"
+ ],
+ "total_before_ms": 8.6,
+ "total_after_ms": 10.9,
+ "median_before_ms": 10.13680000005479,
+ "median_after_ms": 9.247299999969982,
+ "ops_after": [
+  "Filter",
+  "Hash Group By",
+  "Hash Join",
+  "Order By",
+  "Projection",
+  "Sequential Scan",
+  "Summary",
+  "Table Scan",
+  "Window"
+ ],
+ "index_scan": false
+}
